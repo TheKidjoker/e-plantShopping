@@ -1,0 +1,131 @@
+/* Paradise Nursery landing page */
+
+.app-container {
+  min-height: 100vh;
+  width: 100%;
+}
+
+.landing-page {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  transition: opacity 0.6s ease;
+}
+
+.landing-page.fade-out {
+  display: none;
+}
+
+/* Background image for the Paradise Nursery landing page */
+.background-image {
+  position: absolute;
+  inset: 0;
+  background-image: url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1920&q=80');
+  background-color: #2e4a2e;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: 0;
+}
+
+.background-image::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
+  width: 100%;
+  max-width: 1200px;
+  padding: 40px 24px;
+  color: #ffffff;
+}
+
+.landing_content {
+  flex: 1 1 360px;
+  text-align: center;
+}
+
+.landing_content h1 {
+  font-size: 3rem;
+  margin: 0 0 16px;
+  letter-spacing: 1px;
+}
+
+.divider {
+  width: 80px;
+  height: 4px;
+  margin: 0 auto 16px;
+  background-color: #4caf50;
+  border-radius: 2px;
+}
+
+.landing_content p {
+  font-size: 1.4rem;
+  margin: 0 0 32px;
+}
+
+.get-started-button {
+  padding: 14px 40px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #4caf50;
+  border: none;
+  border-radius: 30px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.get-started-button:hover {
+  background-color: #3d8b40;
+  transform: translateY(-2px);
+}
+
+.aboutus_container {
+  flex: 1 1 420px;
+}
+
+.about-us-container {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  padding: 24px 28px;
+  backdrop-filter: blur(4px);
+}
+
+.about-us-description {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #b9f6ca;
+  margin-top: 0;
+}
+
+.about-us-content {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.product-list-container {
+  display: none;
+}
+
+.product-list-container.visible {
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .landing_content h1 {
+    font-size: 2.2rem;
+  }
+}
